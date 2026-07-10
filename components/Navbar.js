@@ -8,7 +8,6 @@ const navItems = [
   { label: 'El Estudio',        href: '/el-estudio' },
   { label: 'Equipo',            href: '/equipo' },
   { label: 'Áreas de Práctica', href: '/areas-de-practica' },
-  { label: 'Noticias',          href: '/noticias' },
   { label: 'Contáctanos',       href: '/contactanos' },
 ]
 
