@@ -10,7 +10,7 @@ export default function EquipoPage() {
     <>
       <Seo
         title="Nuestro Equipo | Amprimo, Flury, Barboza & Rodríguez Abogados"
-        description="Diecisiete abogados con sólida formación y experiencia en el sector público y privado. Conoce a los socios y asociados del Estudio Amprimo, especialistas en todas las áreas del derecho."
+        description="Abogados con sólida formación y experiencia en el sector público y privado. Conoce a los socios y asociados del Estudio Amprimo, especialistas en todas las áreas del derecho."
         path="/equipo"
         preloadImage="/images/hero-contactanos.webp"
         schema={[
@@ -45,7 +45,7 @@ export default function EquipoPage() {
               Nuestro Equipo
             </h1>
             <p className="text-white/55 text-base lg:text-lg leading-relaxed mt-4 max-w-3xl">
-              Diecisiete abogados con sólida formación y experiencia en el sector público y privado,
+              Abogados con sólida formación y experiencia en el sector público y privado,
               unidos por una misma forma de ejercer el derecho: con rigor, profundidad y compromiso total.
             </p>
           </div>

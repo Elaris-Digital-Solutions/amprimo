@@ -122,17 +122,6 @@ export const associates = [
     bio: 'Especialista en las áreas de Propiedad Intelectual, Derecho de la Competencia, así como en Derecho Administrativo. Ha formado parte de la Oficina de Propiedad Intelectual de la PUCP y ha trabajado en la Dirección de Signos Distintivos del INDECOPI.\n\nAsimismo, ha participado en diversos proyectos en calidad de consultora en propiedad intelectual, se ha desempeñado como adjunta de docencia del curso de Propiedad Industrial en la Facultad de Derecho de la PUCP y como docente de formación continua en la misma casa de estudios.',
   },
   {
-    name: 'Kepler Panduro',
-    role: 'Asociado',
-    img: '/images/KEPLER-PANDURO-1.webp',
-    speciality: 'Civil · Procesal y Controversias',
-    areas: ['Derecho Civil', 'Procesal y Solución de Controversias'],
-    email: 'kpanduro@amprimoabogados.com',
-    linkedin: 'https://www.linkedin.com/in/kepler-panduro-palacios-a4077157/',
-    education: 'Abogado graduado de la Pontificia Universidad Católica del Perú, especialista en Derecho Procesal y Solución de Controversias. Ha participado en diversos procesos judiciales y arbitrales en materia civil y constitucional.',
-    bio: 'Kepler cuenta con una amplia experiencia en la estructuración y desarrollo de estrategias procesales así como en la intervención en arbitrajes privados y ante entidades públicas.\n\nAntes de incorporarse al Estudio, Kepler ha trabajado como abogado asociado del Estudio Rodrigo, Elías & Medrano.',
-  },
-  {
     name: 'Alfredo Sotomayor',
     role: 'Asociado',
     img: '/images/ALFREDO-SOTOMAYOR-2.webp',
